@@ -186,6 +186,10 @@ REDIRECTS = {
     "/blog/intercom-upgrade-articles/": "/guides/upgrade-buzzer-to-video/",
     "/blog/ip-based-intercom-systems-how-they-work-and-why-you-need-one/": "/intercom-installation/ip-smartphone/",
     "/blog/security-benefits-articles/": "/intercom-installation/video/",
+    "/blog/when-building-buzzer-system-repair-is-necessary-a-guide/": "/guides/repair-or-replace-intercom/",
+    "/blog/top-rated-intercom-system-installers-in-nyc-a-2026-guide/": "/intercom-installation/",
+    "/blog/comprehensive-intercom-services-articles/": "/guides/",
+    "/wp-content/uploads/2024/12/Akuvox-R29C-B-Datasheet-V.3.pdf": "/akuvox-r29/",
     "/blog/traditional-intercom-vs-smart-intercom-system-whats-right-for-you/": "/guides/wired-vs-wireless-intercom/",
 }
 # WordPress leftovers that should not 404
@@ -254,6 +258,9 @@ def head(ctx):
         out.append('<meta name="robots" content="noindex">')
         out.append('<meta name="claude:viewport-fit-sides" content="cover">')
     out += [f'<link rel="stylesheet" href="{FONTS}">', f'<link rel="stylesheet" href="{ctx.asset("site.css")}?v={ASSET_V}">']
+    if p["path"] == "":
+        out.append(f'<link rel="preload" as="image" href="{ctx.asset("img/hero-building-828.webp")}" media="(max-width:860px)" fetchpriority="high">')
+        out.append(f'<link rel="preload" as="image" href="{ctx.asset("img/hero-building-1280.webp")}" media="(min-width:861px)" fetchpriority="high">')
     out.append(f'<link rel="icon" href="{ctx.asset("favicon-32.png")}" sizes="32x32" type="image/png">')
     out.append(f'<link rel="apple-touch-icon" href="{ctx.asset("apple-touch-icon.png")}">')
     out.append('<meta name="theme-color" content="#3698C2">')

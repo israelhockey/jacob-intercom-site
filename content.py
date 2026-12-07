@@ -37,7 +37,7 @@ def symptom(path, nav, title, desc, h1, lead, notice, causes, checks, fix, cost,
 # ───────────────────────────── Home ─────────────────────────────
 
 HOME = """
-<section class="home-hero" style="--hero:url('{{a:img/hero-building.webp}}')"><div class="wrap">
+<section class="home-hero" style="--hero:url('{{a:img/hero-building-1280.webp}}');--hero-sm:url('{{a:img/hero-building-828.webp}}')"><div class="wrap">
 <h1>Professional intercom installation and repair for New York buildings</h1>
 <p>Over 35 years of outstanding customer service. Jacob Intercom installs, repairs, maintains and upgrades intercom systems for apartment buildings, landlords, property managers and management companies throughout NYC.</p>
 <div class="btn-row"><a class="btn btn-brass" href="#quote">Get a free quote</a><a class="btn btn-ghost" href="tel:+17182522730">Call 718-252-2730</a></div>
@@ -107,8 +107,8 @@ page(path="", nav="Home", no_reviews=True, home_form=True, title="Intercom Insta
 # ───────────────────────────── Repair hub ─────────────────────────────
 
 page(path="intercom-repair/", nav="Intercom repair",
-     title="Intercom Repair NYC: Buzzers & Door Release | Jacob Intercom",
-     desc="Intercom repair for NYC apartment buildings, co-ops and portfolios. One unit, one riser or the whole building, diagnosed and priced before work starts.",
+     title="Intercom Repair NYC & Brooklyn | Jacob Intercom",
+     desc="Same-day intercom repair in NYC and Brooklyn: buzzers, door release, entry panels. Apartment buildings and co-ops, priced before work starts. 718-252-2730.",
      h1="Intercom repair in New York City",
      lead="Same-day service, expertise in wired and wireless systems, competitive pricing and transparent repairs. Whether it's one apartment or the whole building, we find the fault and fix it.",
      facts=["<b>35 years</b> servicing New York buildings", "<b>Same-day</b> service available", "<b>15 brands</b>, including Lee-Dan", "Price given <b>before</b> work starts"],
@@ -292,7 +292,7 @@ symptom(
 
 symptom(
     "intercom-repair/entry-panel/", "Entry panel repair",
-    "Intercom Entry Panel Repair & Replacement NYC | Jacob Intercom",
+    "Entry Panel Repair & Replacement NYC | Jacob Intercom",
     "Broken, vandalised or worn intercom entry panel? Button, faceplate and full panel replacement in New York, on your existing wiring where possible.",
     "Damaged entry panel repair",
     "Buttons that stick, names nobody can read, a cracked faceplate, or a panel someone has forced open.",
@@ -385,7 +385,7 @@ page(path="intercom-repair/emergency/", nav="Emergency repair",
 # ───────────────────────────── Lee-Dan hub ─────────────────────────────
 
 page(path="lee-dan-intercom-systems/", nav="Lee-Dan",
-     title="Lee-Dan Intercom Repair, Parts & Service NYC | Jacob Intercom",
+     title="Lee-Dan Intercom Repair, Parts & Service | Jacob Intercom",
      desc="Lee-Dan intercom repair in NYC: IR-203, IR-204 and IR-205 stations, PK-543 amplifiers and lobby panels. Repairs, parts and upgrades on existing wiring.",
      h1="Lee-Dan intercom repair and service",
      lead="Professional installation, repair and replacement for Lee-Dan IR-203, IR-204 and IR-205 intercom systems. We help property owners, managers and supers keep reliable building entry, and we tell you honestly when a repair makes more sense than a replacement.",
@@ -552,7 +552,7 @@ ld("pk-543-amplifier", "PK-543 amplifier",
    facts=["Powers the <b>whole building</b>", "Works with <b>3, 4 and 5-wire</b> stations", "Still available"])
 
 ld("lobby-panels", "Lobby panels",
-   "Lee-Dan Lobby Panel Repair & Replacement NYC | Jacob Intercom",
+   "Lee-Dan Lobby Panel Repair & Replacement | Jacob Intercom",
    "Lee-Dan lobby panel repair in New York: worn buttons, corroded speakers, faded directories and full panel replacement on existing wiring.",
    "Lee-Dan lobby panels",
    "The panel at the front door takes the weather, the wear and the abuse. It is also the part of a Lee-Dan system that is easiest to renew.",
@@ -1421,7 +1421,7 @@ short_brand("m-and-s", "M&S",
 def borough(path, name, title, stock, hoods, note):
     hood_list = ", ".join(hoods)
     page(path=path, nav=name[0].upper() + name[1:], title=title,
-         desc=f"Intercom repair and installation in {name}. Buzzers, door releases, video entry and Lee-Dan systems. Call 718-252-2730.",
+         desc=f"Intercom repair and installation in {name}: buzzers, door releases, video entry and Lee-Dan systems. 35 years in business. Call 718-252-2730.",
          h1=f"Intercom repair and installation in {name}",
          lead=f"We repair and install intercoms in every kind of building in {name}. Priced before work starts.",
          facts=["<b>35 years</b> in New York", "<b>Free</b> estimates", "<b>4.7 stars</b> from 23 Google reviews"],
@@ -1446,7 +1446,7 @@ def borough(path, name, title, stock, hoods, note):
          related=[("intercom-repair/", "Intercom repair"), ("lee-dan-intercom-systems/", "Lee-Dan systems"), (INST, "Installation"), ("contact/", "Contact us")])
 
 
-borough("intercom-installation-brooklyn/", "Brooklyn", "Intercom Repair & Installation Brooklyn NY | Jacob Intercom",
+borough("intercom-installation-brooklyn/", "Brooklyn", "Intercom Repair & Installation Brooklyn | Jacob Intercom",
         """<p>Brooklyn is our home borough: the office is on Avenue F in Kensington. Its housing runs from brownstones and limestone rowhouses in Park Slope, Bed-Stuy and Crown Heights, to pre-war walk-ups and elevator buildings along Ocean Parkway, Eastern Parkway and in Flatbush, to co-ops in Brooklyn Heights and new towers downtown and in Williamsburg.</p>
 <p>That means every kind of intercom: [[lee-dan-intercom-systems/|Lee-Dan]] and TekTone audio in walk-ups, two-wire video in upgraded co-ops, and phone-based systems in new buildings.</p>""",
         ["Kensington", "Flatbush", "Midwood", "Borough Park", "Bay Ridge", "Sheepshead Bay", "Park Slope", "Bed-Stuy", "Crown Heights", "Williamsburg", "Brooklyn Heights", "Bushwick"],
@@ -1466,7 +1466,7 @@ borough("intercom-installation-bronx/", "the Bronx", "Intercom Repair & Installa
 <p>Large buildings here often have long riser runs and several entrances, and many still run on older audio systems that are good candidates for an [[intercom-replacement/|upgrade on the existing wire]].</p>""",
         ["Riverdale", "Kingsbridge", "Fordham", "Grand Concourse", "Mott Haven", "Pelham Bay", "Throgs Neck", "Morris Park", "Parkchester"],
         "")
-borough("intercom-installation-staten-island/", "Staten Island", "Intercom Repair & Installation Staten Island | Jacob Intercom",
+borough("intercom-installation-staten-island/", "Staten Island", "Intercom Repair & Install Staten Island | Jacob Intercom",
         """<p>Staten Island is mostly one and two-family houses, with apartment buildings and co-ops along the North Shore and near the ferry, and garden apartment complexes elsewhere.</p>
 <p>Our work there is in the apartment buildings, co-ops and garden complexes.</p>""",
         ["St. George", "Stapleton", "Tompkinsville", "New Brighton", "West Brighton", "Port Richmond", "Great Kills", "Tottenville", "New Dorp"],
@@ -1602,7 +1602,7 @@ svc("security-cameras/", "Security cameras",
      ("Which camera brands do you install?", "Contact us for details: {{tel}}.")],
     ["Placement, recording, phone viewing", "Buildings, stores and homes", "Repair"])
 svc("security-cameras/apartment-buildings/", "Cameras for apartment buildings",
-    "Security Cameras for NYC Apartment Buildings | Jacob Intercom",
+    "Apartment Building Security Cameras NYC | Jacob Intercom",
     "Security cameras for New York apartment buildings: entrances, mailrooms, hallways and package areas. Placement, recording, access for supers and boards.",
     "Security cameras for apartment buildings",
     "Package theft, propped doors and strangers in the stairwell. A few well-placed cameras deal with most of it.",
@@ -2045,7 +2045,7 @@ guide("intercom-wiring-explained", "Intercom wiring",
        ("Can I mix stations with different wire counts?", "No. Every station on a line must match the system's wire count.")])
 
 guide("apartment-intercom-troubleshooting", "Troubleshooting by symptom",
-      "Apartment Intercom Troubleshooting by Symptom | Jacob Intercom",
+      "Intercom Troubleshooting by Symptom | Jacob Intercom",
       "Apartment intercom not working? Match the symptom to the likely cause, see what building staff can check, and when to call a technician.",
       "Apartment intercom troubleshooting",
       "Find what your intercom is doing in the table, then follow the link for the causes, the checks and the fix.",
@@ -2279,7 +2279,7 @@ page(path="reviews/", nav="Reviews",
 # ───────────────────────────── Home intercoms and wider areas ─────────────────────────────
 
 page(path="service-areas/", nav="Service areas",
-     title="Intercom Service Areas: All Five NYC Boroughs | Jacob Intercom",
+     title="Intercom Service Areas: All 5 NYC Boroughs | Jacob Intercom",
      desc="Jacob Intercom covers all five New York City boroughs: Brooklyn, Manhattan, Queens, the Bronx and Staten Island. Find your area.",
      h1="Where we work",
      lead="All five boroughs of New York City, from our base in Brooklyn.",
@@ -2306,7 +2306,7 @@ HOODS = []
 def hood(slug, name, bpath, bname, stock, systems, extra=""):
     HOODS.append((slug, name, bname))
     page(path=f"service-areas/{slug}/", nav=name,
-         title=(f"Intercom Repair {name}, {bname} | Jacob Intercom" if len(name) + len(bname) < 26 else f"Intercom Repair {name} | Jacob Intercom"),
+         title=(f"Intercom Repair {name}, {bname} | Jacob Intercom" if len(name) + len(bname) < 26 else f"Intercom Repair {name.replace('Lower East Side','LES')} | Jacob Intercom"),
          desc=f"Intercom repair and installation in {name}, {bname}. Buzzers, door releases, video entry and Lee-Dan systems.",
          h1=f"Intercom service for {name} buildings",
          lead=f"Intercom repair, service agreements and system replacements for the apartment buildings and co-ops we look after in {name}.",
@@ -2624,7 +2624,7 @@ page(path="intercom-maintenance-contract/", nav="Service agreements",
            ("How do we report a fault?", "Your super or office calls {{tel}}. Agreement buildings go to the front of the schedule.")])
 
 page(path="intercom-replacement/", nav="Building upgrades",
-     title="Building Intercom Replacement & Upgrades NYC | Jacob Intercom",
+     title="Intercom Replacement & Upgrades NYC | Jacob Intercom",
      desc="Whole-building intercom replacement in NYC: Lee-Dan and older audio systems upgraded to video and smartphone entry, with the building occupied.",
      h1="Building intercom upgrades and system replacement",
      lead="From upgrading an existing system to a complete new installation, we deliver dependable intercom systems without sacrificing quality. We look at the wiring your building already has first, and keep the old system working until the new one is ready.",
